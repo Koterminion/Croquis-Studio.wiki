@@ -1,6 +1,6 @@
 # Croquis Studio
 
-## Introduction:h
+## Introduction
 
 This document will be going over the priority features of Croquis Studio.
 It will also make a note over the Design considerations.
