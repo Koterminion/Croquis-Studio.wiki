@@ -23,3 +23,6 @@ Croquis Studio is an application that will be an open source alternative to curr
 * [24-04] Preload the previous and next image to prevent image loading time.
 * [24-04] When clicking on next, the timer resets and the next image is selected.
 * [24-04] Clicking on stop session stops the session and brings you back to the main menu.
+
+### Future ideas
+* [25-04] Check drawn pictures at end of the session.
