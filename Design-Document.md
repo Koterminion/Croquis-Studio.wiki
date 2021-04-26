@@ -19,10 +19,11 @@ Croquis Studio is an application that will be an open source alternative to curr
 ### Session view
 * [24-04] Resizing the window resizes the images.
 * [24-04] Add a timer that counts down as a number and is visible in the session view.
-* [24-04] The timer makes a noise when it hits 0.
+* [24-04] The timer makes a noise when it hits 0. 
 * [24-04] Preload the previous and next image to prevent image loading time.
 * [24-04] When clicking on next, the timer resets and the next image is selected.
 * [24-04] Clicking on stop session stops the session and brings you back to the main menu.
 
 ### Future ideas
 * [25-04] Check drawn pictures at end of the session.
+* [25-04] Image posterization
